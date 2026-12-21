@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="TaskFlow is a simple and modern to-do list application. Organize your daily tasks, track completed work and stay productive.">
+
+    <meta name="keywords"
+        content="TaskFlow, To-Do List, Task Manager, Productivity, Daily Tasks">
+
+    <meta name="author" content="Harini">
+
+    <meta name="theme-color" content="#102a43">
+
+    <title>TaskFlow | Smart To-Do List</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <main class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+
+            <a href="#" class="logo" aria-label="TaskFlow home">
+                TaskFlow<span>.</span>
+            </a>
+
+            <p class="tagline">
+                Plan your day. Achieve your goals.
+            </p>
+
+        </header>
+
+
+        <!-- Main To-Do Application -->
+        <section class="todo-card" aria-labelledby="main-title">
+
+            <!-- Heading -->
+            <div class="card-heading">
+
+                <div class="heading-content">
+
+                    <p class="eyebrow">
+                        YOUR WORKSPACE
+                    </p>
+
+                    <h1 id="main-title">
+                        My Tasks
+                    </h1>
+
+                    <p class="subtitle">
+                        Make today productive.
+                    </p>
+
+                </div>
+
+                <div class="task-icon" aria-hidden="true">
+                    ✓
+                </div>
+
+            </div>
+
+
+            <!-- Add Task Form -->
+            <form id="form" class="task-form">
+
+                <label for="text">
+                    Add a new task
+                </label>
+
+                <div class="input-group">
+
+                    <input
+                        type="text"
+                        id="text"
+                        name="task"
+                        placeholder="What needs to be done?"
+                        maxlength="150"
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" id="add-btn">
+                        + Add Task
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <!-- Task Summary -->
+            <section class="task-section" aria-label="Task management">
+
+                <div class="task-summary">
+
+                    <div>
+                        <h2>My List</h2>
+
+                        <p
+                            id="count"
+                            aria-live="polite"
+                            aria-atomic="true"
+                        >
+                            0 left
+                        </p>
+                    </div>
+
+                    <button
+                        type="button"
+                        id="clear-completed"
+                        class="clear-btn"
+                    >
+                        Clear completed
+                    </button>
+
+                </div>
+
+
+                <!-- Task Filters -->
+                <nav
+                    class="filters"
+                    aria-label="Filter tasks"
+                >
+
+                    <button
+                        type="button"
+                        class="filter active"
+                        data-filter="all"
+                        aria-pressed="true"
+                    >
+                        All
+                    </button>
+
+                    <button
+                        type="button"
+                        class="filter"
+                        data-filter="active"
+                        aria-pressed="false"
+                    >
+                        Active
+                    </button>
+
+                    <button
+                        type="button"
+                        class="filter"
+                        data-filter="done"
+                        aria-pressed="false"
+                    >
+                        Done
+                    </button>
+
+                </nav>
+
+
+                <!-- Dynamic Task List -->
+                <ul
+                    id="list"
+                    class="task-list"
+                    aria-label="Your tasks"
+                >
+                </ul>
+
+
+                <!-- Empty State -->
+                <p
+                    id="empty-message"
+                    class="empty-message"
+                    aria-live="polite"
+                >
+                    No tasks yet. Add your first task!
+                </p>
+
+            </section>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="footer">
+
+            <p>
+                © 2026 TaskFlow. Stay organized, stay productive.
+            </p>
+
+            <p class="footer-note">
+                Designed with care.
+            </p>
+
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
